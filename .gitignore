@@ -1,0 +1,43 @@
+# Go build artifacts and binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+tmp/
+services/chord-etl/chord-etl
+
+# Coverage artifacts
+.cov/
+coverage.out
+coverage.txt
+coverage.html
+
+# Go workspace overrides
+go.work
+go.work.sum
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Internal developer plans and notes
+.plans/
+.visions/
+
+# Logs
+*.log
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
